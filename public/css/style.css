@@ -1,0 +1,155 @@
+html,
+body {
+  height: 100%; /* full page height */
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+   
+}
+
+main {
+  flex: 1; /* takes available space */
+}
+
+
+.navbar {
+  height: 4rem;
+  padding-left: 4rem !important;
+  background-color: white !important;
+}
+
+.fa-compass {
+  color: #fe424d;
+  font-size: 2rem;
+}
+
+footer {
+  margin-top: auto; /* pushes footer down */
+}
+
+.nav-link {
+  color: #222222 !important;
+  font-weight: 600 !important;
+}
+
+.f-info-links a {
+  text-decoration: none;
+  color: #222222;
+  font-size: 0.8rem;
+}
+
+/* .f-info-brand {
+    font-size: 0.9rem;
+} */
+
+.f-info-links a:hover {
+  text-decoration: underline;
+}
+
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+/* .f-info-socials {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+
+.f-info-socials i {
+  margin-top: 0.2rem;
+  font-size: 1.3rem;
+  color: #555;
+  cursor: pointer;
+  background: none;
+  padding: 0;
+}
+
+.f-info-socials i:hover {
+  color: #fe424d; /* hover effect */
+}
+.f-info {
+  height: 6rem;
+  background-color: #ebebeb;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: space-evenly;
+  text-align: center;
+}
+
+.card {
+  border: none !important;
+  margin-bottom: 2rem;
+}
+
+.card-img-top {
+  border-radius: 1rem !important;
+  width: 100% !important;
+  object-fit: cover !important;
+}
+
+.card-body {
+  padding: 0 !important;
+}
+
+.card-text {
+  font-weight: 500 !important;
+}
+
+#listing-link {
+  text-decoration: none;
+}
+
+.card-img-overlay {
+  opacity: 0;
+}
+.card-img-overlay:hover {
+  opacity: 0.2;
+  background-color: white;
+}
+
+.add-btn {
+  background-color: #fe424d !important;
+  color: white !important;
+  border: none !important;
+  width: 8rem !important;
+}
+
+/* .form-control {
+  border-radius: 8px !important;
+  background: #fdfdfd !important;
+}
+
+.form-control:focus {
+  background: #fff !important;
+} */
+
+/* Buttons */
+button, .btn {
+  background: #fe424d !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 10px 18px !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  transition: all 0.2s !important;
+}
+
+button:hover, .btn:hover {
+  background: #e63946 !important;
+  box-shadow: 0 4px 10px rgba(254, 66, 77, 0.3) !important;
+}
+
